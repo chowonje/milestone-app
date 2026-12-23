@@ -40,5 +40,6 @@ Codex, Claude Code, Grok Build, Antigravity와 연결할 수 있습니다. GitHu
 
 Milestone is a Mac app that keeps your goals, plans, branches and AI coding results in one place, so you
 always know what to do next and why. It runs on Apple Silicon with macOS 12 or later, and the app itself
-is available in English, Korean and Simplified Chinese.
+is available in English, Korean, Simplified Chinese and,
+in part, Japanese.
 [Download the preview](https://github.com/chowonje/milestone-app/releases). Issues in English are welcome.
