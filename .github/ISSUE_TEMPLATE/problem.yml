@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: Milestone 버전
-      description: 메뉴 막대의 Milestone → Milestone에 관하여, 또는 내려받은 ZIP의 이름에서 볼 수 있습니다.
+      description: 메뉴 막대의 Milestone → About Milestone, 또는 내려받은 ZIP의 이름에서 볼 수 있습니다.
       placeholder: 0.2.0-alpha.3
     validations: { required: true }
   - type: input
