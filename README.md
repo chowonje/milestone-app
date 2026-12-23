@@ -15,6 +15,7 @@
 <p align="center">
   <a href="INSTALL.md">설치와 업데이트</a> ·
   <a href="GETTING-STARTED.md">처음 시작하기</a> ·
+  <a href="CONNECT.md">GitHub·AI 연결</a> ·
   <a href="PRIVACY.md">개인정보</a> ·
   <a href="https://github.com/chowonje/milestone-app/issues/new/choose">문의</a>
 </p>
@@ -28,7 +29,7 @@
 - **AI에 맡길 범위 정하기:** 코딩 앱에 전달할 내용을 직접 확인하고 승인합니다.
 - **결과 검토:** 돌아온 변경과 검사 결과를 보고 수락할지 결정합니다.
 
-Codex, Claude Code, Grok Build, Antigravity와 연결할 수 있습니다. GitHub에서는 정보를 읽기만 하고,
+Codex, Claude Code, Grok Build, Antigravity와 [연결](CONNECT.md)할 수 있습니다. GitHub에서는 정보를 읽기만 하고,
 코드는 연결한 코딩 앱에서 작성합니다. 계정 없이 예시 프로젝트로 먼저 둘러볼 수 있습니다.
 
 ## 시험판입니다
