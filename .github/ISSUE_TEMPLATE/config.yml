@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 보안 문제 (비공개) · Security
+    url: https://github.com/chowonje/milestone-app/security/advisories/new
+    about: 보안 문제는 공개 문의 대신 여기로 알려 주세요.

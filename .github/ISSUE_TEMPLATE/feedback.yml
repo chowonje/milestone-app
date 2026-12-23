@@ -1,0 +1,9 @@
+name: 의견 보내기 · Feedback
+description: 헷갈린 곳이나 있으면 좋을 기능
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 어떤 점이 헷갈렸거나 필요했나요?
+      description: 이 글은 누구나 볼 수 있습니다. 실제 프로젝트 내용은 적지 마세요.
+    validations: { required: true }
