@@ -1,0 +1,13 @@
+{
+  "name": "milestone-app",
+  "description": "Milestone for Mac",
+  "owner": { "name": "Milestone" },
+  "plugins": [
+    {
+      "name": "milestone",
+      "source": "./claude-plugin",
+      "description": "See the next step, draft plans and check work awaiting review in Milestone for Mac.",
+      "category": "productivity"
+    }
+  ]
+}

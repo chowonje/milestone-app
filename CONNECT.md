@@ -5,7 +5,7 @@
 - [GitHub 연결](#github-연결)
 - [MCP 연결](#mcp-연결): Codex, Claude Code, Grok Build, Antigravity
 - [Git에 올리지 않을 파일](#git에-올리지-않을-파일)
-- [스킬 설치](#스킬-설치): Codex
+- [스킬 설치](#스킬-설치): Codex, Claude Code
 - [여러 AI에게 작업 나눠 맡기기](#여러-ai에게-작업-나눠-맡기기)
 - [연결이 안 될 때](#연결이-안-될-때)
 
@@ -79,21 +79,40 @@ Milestone을 연결하고 작업을 맡기면 작업 폴더 안에 아래 파일
 
 ## 스킬 설치
 
-스킬은 자주 하는 요청을 짧게 부르는 기능입니다. **지금은 Codex용만 앱에 들어 있습니다.** 설치하지 않아도
+스킬은 자주 하는 요청을 짧게 부르는 기능입니다. Codex와 Claude Code에서 쓸 수 있습니다. 설치하지 않아도
 MCP 연결은 그대로 쓸 수 있습니다.
+
+### Codex
 
 1. **설정 → 연결 → Codex 설정**에서 MCP를 먼저 연결하세요.
 2. **Milestone 플러그인**에서 **Codex에서 설치**를 누르고, Codex에서 설치를 확인하세요.
 3. Milestone으로 돌아와 **플러그인 다시 확인**을 누르세요. **Codex에서 사용 중**이 보이면 됩니다.
 4. Codex에서 새 대화를 열고 스킬 목록에서 `milestone`을 검색하세요.
 
-| 스킬 | 하는 일 |
-| --- | --- |
-| `milestone-next` | 다음 할 일과 이유를 보여 줍니다. |
-| `milestone-plan` | 목표와 작업 계획을 제안합니다. |
-| `milestone-handoff` | 작업을 맡길 준비가 됐는지 확인합니다. |
-| `milestone-session` | 진행 상황과 막힌 곳을 확인합니다. |
-| `milestone-result` | 결과가 검토를 기다리는지 확인합니다. |
+### Claude Code
+
+1. [MCP를 먼저 연결](#claude-code-grok-build-antigravity)하세요.
+2. Claude Code에서 아래 명령을 차례로 입력하세요.
+
+   ```text
+   /plugin marketplace add chowonje/milestone-app
+   ```
+
+   ```text
+   /plugin install milestone@milestone-app
+   ```
+
+3. 연결한 작업 폴더에서 새 세션을 열고 `/milestone:next`를 입력하세요. 프로젝트와 다음 할 일이 나오면 됩니다.
+
+### 스킬 목록
+
+| Codex | Claude Code | 하는 일 |
+| --- | --- | --- |
+| `milestone-next` | `/milestone:next` | 다음 할 일과 이유를 보여 줍니다. |
+| `milestone-plan` | `/milestone:plan` | 목표와 작업 계획을 제안합니다. |
+| `milestone-handoff` | `/milestone:handoff` | 작업을 맡길 준비가 됐는지 확인합니다. |
+| `milestone-session` | `/milestone:session` | 진행 상황과 막힌 곳을 확인합니다. |
+| `milestone-result` | `/milestone:result` | 결과가 검토를 기다리는지 확인합니다. |
 
 작업 승인과 결과 수락은 스킬이 대신하지 않습니다. Milestone에서 직접 결정하세요.
 

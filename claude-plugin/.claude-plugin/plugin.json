@@ -1,0 +1,9 @@
+{
+  "name": "milestone",
+  "displayName": "Milestone for Mac",
+  "version": "0.1.0",
+  "description": "Use the project connected to Milestone on this Mac to see the next step, draft plans and check work awaiting review.",
+  "author": { "name": "Milestone" },
+  "homepage": "https://github.com/chowonje/milestone-app",
+  "repository": "https://github.com/chowonje/milestone-app"
+}

@@ -37,7 +37,7 @@ Codex, Claude Code, Grok Build, Antigravity와 [연결](CONNECT.md)할 수 있�
 기능과 화면이 바뀔 수 있습니다. 중요한 프로젝트라면 [백업](INSTALL.md#백업)을 먼저 만들어 두세요.
 작업을 맡기고 결과를 수락하는 데까지 시험한 코딩 앱은 아직 Codex뿐입니다.
 
-이 저장소에는 앱 파일과 안내만 있고 소스 코드는 없습니다. 사용하기 전에 [이용 조건](TERMS.md)을 확인하세요.
+이 저장소에는 앱 파일, 안내, Claude Code용 스킬이 있고 앱의 소스 코드는 없습니다. 사용하기 전에 [이용 조건](TERMS.md)을 확인하세요.
 
 ## English
 
